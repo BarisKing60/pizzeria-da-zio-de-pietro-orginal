@@ -1,0 +1,18 @@
+
+*{box-sizing:border-box;margin:0;padding:0}html,body{font-family:Open Sans,Arial,sans-serif;background:#f7f3ef;color:#222}
+.container{max-width:1100px;margin:0 auto;padding:1rem}
+.site-header{background:#fff;border-bottom:1px solid #e6ddd6;position:sticky;top:0;z-index:40}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:0.75rem 1rem}
+.logo{font-family:Lora,serif;color:#6b3f2b;font-weight:700;font-size:1.4rem}
+.main-nav ul{list-style:none;display:flex;gap:1rem}
+.main-nav a{text-decoration:none;color:#3b2b26}
+.hero{padding:3rem 0;background:linear-gradient(180deg,rgba(168,91,42,0.03),transparent)}
+.hero-grid{display:grid;grid-template-columns:1fr 420px;gap:1.5rem;align-items:center}
+.hero-image img{width:100%;border-radius:10px;object-fit:cover}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;padding:1rem 0}
+.menu-item{background:#fffaf6;padding:0.9rem;border-radius:10px;border:1px solid #efe6de;display:flex;flex-direction:column;gap:0.5rem}
+.menu-item img{width:100%;height:140px;object-fit:cover;border-radius:6px}
+.price{color:#a85b2a;font-weight:700;margin-top:auto}
+.section{padding:2rem 0}
+.site-footer{padding:1rem 0;text-align:center;background:#fffaf7;border-top:1px solid #efe7e2}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.main-nav ul{display:none}}
